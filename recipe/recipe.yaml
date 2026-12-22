@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-llamaindex
-  version: "0.64.1"
+  version: "0.64.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_llamaindex-${{ version }}.tar.gz
-  sha256: 3888860cd578a2fe6fa24da454f6c6fb8b54a2c2117feb444fe73223d3dfb75c
+  sha256: 6359c1ef528ddac6f75f57702efcc1b137219b8c0398403b0dfdbebb8425609f
 
 build:
   number: 0
